@@ -37,6 +37,7 @@ BuildRequires:	cmake(KF6WindowSystem)
 BuildRequires:	cmake(KF6XmlGui)
 BuildRequires:	cmake(KF6WidgetsAddons)
 BuildRequires:	cmake(KF6DBusAddons)
+BuildRequires:	cmake(KF6CoreAddons)
 BuildRequires:  pkgconfig(polkit-qt6-1)
 
 # (tpg) this requires all the filesystem tools needed to manipulate filesystems
